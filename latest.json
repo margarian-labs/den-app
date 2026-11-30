@@ -1,0 +1,15 @@
+{
+  "version": "0.9.0",
+  "notes": "See the release notes on GitHub.",
+  "pub_date": "2026-11-30T17:04:22.395Z",
+  "platforms": {
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdnNqNmVqaDRxNmtSL2VMZGJvYTR3OUR5ZWwrenJSZlYveUJzbkNIOG1aL0tJdGNhcUJ4NVpFQ21FQzhoYlBsN2pTSlVwUlIyNHdiMVh4RjZBRnY2dHAxV3pvZERNeGdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDU4MjYyCWZpbGU6RGVuXzAuOS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjkuMApwUk00NExsQlBTM3lSeW44QmFIZnU0MFp2ZGNITVowaldNWTROcGdRanNucnp2NDJRMFk0L3lRZHdjSEU4d2NOUHh2YkNPbjl6RnAvcE9WRi9kdjBDZz09Cg==",
+      "url": "https://github.com/margarian-labs/den-app/releases/download/v0.9.0/Den_0.9.0_x64-setup.exe"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdnNqNmVqaDRxNmtSL2VMZGJvYTR3OUR5ZWwrenJSZlYveUJzbkNIOG1aL0tJdGNhcUJ4NVpFQ21FQzhoYlBsN2pTSlVwUlIyNHdiMVh4RjZBRnY2dHAxV3pvZERNeGdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDU4MjYyCWZpbGU6RGVuXzAuOS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjkuMApwUk00NExsQlBTM3lSeW44QmFIZnU0MFp2ZGNITVowaldNWTROcGdRanNucnp2NDJRMFk0L3lRZHdjSEU4d2NOUHh2YkNPbjl6RnAvcE9WRi9kdjBDZz09Cg==",
+      "url": "https://github.com/margarian-labs/den-app/releases/download/v0.9.0/Den_0.9.0_x64-setup.exe"
+    }
+  }
+}
