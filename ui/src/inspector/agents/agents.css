@@ -1,0 +1,4 @@
+/* The Stop control of a running background job: the pop-up's Stop button, sitting at the row's right.
+   Hidden at rest and shown on hover, so the resting row keeps the mockup's look (visibility only, never a size). */
+.v17 .den-agents-stopper{position:absolute;right:4px;top:50%;transform:translateY(-50%);visibility:hidden}
+.v17 .v17s-sr:hover .den-agents-stopper,.v17 .v17s-sr:focus-within .den-agents-stopper{visibility:visible}

@@ -1,0 +1,10 @@
+.v17 .den-centre {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+.v17 .den-term-host.den-term-hidden {
+  display: none;
+}

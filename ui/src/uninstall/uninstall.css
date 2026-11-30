@@ -1,0 +1,24 @@
+/* The uninstall window: the mockup's wun-win content fills the window; the window is the dialog. */
+.v17.den-uninstall {
+  height: 100%;
+  background: #1c1c1c;
+}
+.v17 .wun-win.den-uninstall-win {
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  border: 0;
+  border-radius: 0;
+}
+.v17 .den-uninstall-none {
+  padding: 7px 0;
+  font-size: 11.5px;
+  color: #999999;
+  line-height: 1.45;
+}
+.v17 .wun-row.den-uninstall-dis,
+.v17 .wun-link.den-uninstall-dis,
+.v17 .v17st-btn.den-uninstall-dis {
+  opacity: 0.4;
+  pointer-events: none;
+}

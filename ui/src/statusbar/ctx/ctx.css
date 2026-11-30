@@ -1,0 +1,17 @@
+/* Copied from v1-interactive.html (ix-pop, line 1440): the pop-up is absolutely placed above the page. */
+/* In the mockup #ix-ctx is a child of .v17-app and inherits the .v17 base type (12.5px, #ececec, wrapping text); the app renders it inside .v17c-dock (11.5px, #999999, white-space:nowrap), so re-anchor those inherited values. */
+.v17 .den-ctx-pop{position:absolute;z-index:41;font-size:12.5px;line-height:1.45;color:#ececec;white-space:normal}
+/* The mockup's chip carries .ix-ctx itself; in the app that chip belongs to the status bar, so a transparent span covers it. */
+.v17 .den-ctx-hit{position:absolute;cursor:pointer}
+/* The cover sits over the chip, so the chip's own :hover stops firing; carry it through the cover. */
+.v17 .v17c-dk:has(+ .den-ctx-hit:hover){background:#1f1f1f}
+/* The click-through marks the pop-up rows .ix-click (cursor:pointer) at load; copy that here. */
+.v17 .den-ctx-pop .v17c-mi{cursor:pointer}
+/* Rows that need a running session, while it is not running: the mockup's disabled-button pattern (.v17cl-dis). */
+.v17 .den-ctx-off{opacity:.4;pointer-events:none}
+/* The focus field, copied from v1-interactive.html lines 2131-2133 (rules the click-through adds that mockup.css does not carry). */
+.v17 input.v17sb-field{color:#ececec;outline:0}
+.v17 input.v17sb-field::placeholder{color:#999999}
+.v17 input.v17sb-field:focus{border-color:#6A9BCC}
+/* The mockup's toast sits 54px below .v17-app; here .v17-body is the positioned ancestor, 44px lower, so 10px lands in the same spot. */
+.v17 .ix-toast.den-ctx-toast{top:10px}

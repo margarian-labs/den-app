@@ -1,0 +1,66 @@
+/* The Accounts pane's own pieces. The card rules (.v17st-acct, .v17sc-*) and the dialog rules are
+   already in mockup.css; this file holds the add-account form, which the mockup draws with an
+   inline look, and the small confirm it shows before a sign-out. */
+
+.v17 .den-accounts-form {
+  margin: 8px 0 4px;
+  padding: 12px 13px;
+  border-radius: 10px;
+  background: #222222;
+  border: 1px solid #2e2e2e;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.v17 .den-accounts-frow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.v17 .den-accounts-flab {
+  flex: 0 0 96px;
+  font-size: 12.5px;
+  color: #ececec;
+}
+.v17 .den-accounts-in {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 26px;
+  box-sizing: border-box;
+  padding: 0 9px;
+  border-radius: 6px;
+  border: 1px solid #333333;
+  background: #141414;
+  color: #e6e6e6;
+  font: inherit;
+  font-size: 12px;
+  outline: 0;
+}
+.v17 .den-accounts-in::placeholder {
+  color: #7d7d7d;
+  opacity: 1;
+}
+.v17 .den-accounts-in:focus {
+  border-color: #4782C8;
+}
+.v17 .den-accounts-acts {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+.v17 .den-accounts-err {
+  margin: 2px 0 0;
+  font-size: 11.5px;
+  line-height: 1.45;
+  color: #FF6B80;
+}
+
+/* The note under the cards, with its Check again button. */
+.v17 .den-accounts-note {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.v17 .den-accounts-fail {
+  color: #FF6B80;
+}

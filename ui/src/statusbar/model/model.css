@@ -1,0 +1,8 @@
+/* The pop-up is fixed, so the dock's overflow:hidden cannot clip it. Offsets are divided by
+   the .v17 zoom and passed in style, like the sidebar menu does. */
+.v17 .den-model-pop{position:fixed;z-index:50}
+.v17 .den-model-chip{cursor:pointer}
+.v17 .den-model-pop .v17-upmi{cursor:pointer}
+/* Copied from v1-interactive.html line 1445 (click-through only): row hover. */
+.v17 .den-model-pop .v17-upmi:hover{background:#2a2a2a}
+.v17 .den-model-pop .v17-upmi.v17-upmi-on:hover{background:#264F78}

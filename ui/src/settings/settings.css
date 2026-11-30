@@ -1,0 +1,19 @@
+/* Rules only the click-through page carries (area blocks w3 and w5 of v1-interactive.html) that the
+   Settings dialog needs: the option list under a select, and the light-theme switch colours. */
+
+/* lists inside the Settings dialog (option list under a select, workspace menu): the start page menu look, auto width */
+.v17 .ix-stm{position:absolute;z-index:6}
+.v17 .ix-stm .v17n-menu{width:auto;min-width:110px;max-height:260px;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#3a3a3a transparent}
+.v17 .ix-stm .v17n-mrow.ix-dis{color:#777777}
+.v17 .ix-stm .v17n-mrow.ix-dis:hover{background:transparent}
+.v17 .ix-stm .ix-cdot{width:10px;height:10px;border-radius:50%;flex:0 0 auto}
+
+/* switches: a track that shows against the panel (3:1), a white thumb on both states */
+html[data-den-lt] .v17 .v17st-tg{background:#838383}
+html[data-den-lt] .v17 .v17st-tg i,html[data-den-lt] .v17 .v17st-tg.v17st-on i{background:#ffffff}
+html[data-den-lt] .v17 .v17st-tg.v17st-on{background:var(--accent)}
+/* input outlines: 3:1 against the panel */
+html[data-den-lt] .v17 .v17st-find,html[data-den-lt] .v17 .v17st-numv,html[data-den-lt] .v17 .v17n-box{border-color:#838383}
+
+/* the refuse message of a number field: the mockup's toast sits at the app level, above the dialog */
+.v17 .ix-toast.den-settings-toast{z-index:51}

@@ -1,0 +1,3 @@
+/* The mockup has no red note or red text; a failed open or a parse error shows as one. */
+.v17 .v17st-note.den-memory-err{background:rgba(255,107,128,.10);color:#FF6B80}
+.v17 .den-memory-err{color:#FF6B80}

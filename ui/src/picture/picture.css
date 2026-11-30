@@ -1,0 +1,19 @@
+/* The big view and the hover preview draw an image; the mockup draws an inline SVG, so the svg sizing
+   rules in mockup.css (.v17ft-big svg, .v17ft-prev svg) need their img twin. The values are the mockup's. */
+.v17 .v17ft-big img {
+  flex: 1 1 auto;
+  min-height: 0;
+  width: 100%;
+  object-fit: contain;
+  background: #161616;
+  border-radius: 6px;
+}
+.v17 .v17ft-prev img {
+  display: block;
+  width: 200px;
+  height: 144px;
+  object-fit: contain;
+  background: #161616;
+  border-radius: 5px;
+  margin-bottom: 6px;
+}

@@ -1,0 +1,5 @@
+[
+  { "name": "cookie", "version": "0.18.3", "advisory": "RUSTSEC-2026-0594", "ok": "owner, 2026-11-26" },
+  { "name": "url", "version": "2.5.9", "advisory": "RUSTSEC-2026-0592", "ok": "owner, 2026-11-26" },
+  { "name": "form_urlencoded", "version": "1.2.3", "advisory": "RUSTSEC-2026-0592", "ok": "owner, 2026-11-26 (url 2.5.9 needs it)" }
+]

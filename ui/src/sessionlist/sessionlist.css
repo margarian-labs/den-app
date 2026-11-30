@@ -1,0 +1,4 @@
+/* Copied from v1-interactive.html (ix-pop): the panel is an absolutely placed pop-up above the page. den- prefix only wraps that new outer element. */
+.v17 .den-sessionlist-pop{position:absolute;z-index:40}
+/* Copied from v1-interactive.html line 1513: the click-through divides vh by the UI scale; scoping to the pop keeps this above mockup.css, which loads later. */
+.v17 .den-sessionlist-pop .v17tl{max-height:calc(100vh / var(--ix-z,1.15) - 64px)}

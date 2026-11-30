@@ -1,0 +1,6 @@
+{
+  "autoCompactWindow": 400000,
+  "permissions": {
+    "deny": ["Read(./secrets/**)"]
+  }
+}

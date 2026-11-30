@@ -1,0 +1,30 @@
+/* The Stop pill and the waiting-action line, stacked in the terminal's top-right corner. */
+.v17 .den-centre-stops {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+  pointer-events: none;
+}
+.v17 .den-centre-stops > .v17sb-stop {
+  position: static;
+  pointer-events: auto;
+}
+.v17 .den-centre-stops > .den-centre-pending,
+.v17 .den-centre-stops > .den-centre-pending:hover {
+  cursor: default;
+  background: #1f1f1f;
+}
+.v17 .den-centre-x {
+  display: inline-flex;
+  flex: 0 0 auto;
+  color: #999999;
+  cursor: pointer;
+}
+.v17 .den-centre-x:hover {
+  color: #ffffff;
+}

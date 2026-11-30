@@ -1,0 +1,6 @@
+/* The rows the mockup draws without a button: their caps are the click target. */
+.v17 .den-shortcuts-cap{cursor:pointer;display:inline-flex;align-items:center;gap:0}
+.v17 .den-shortcuts-cap:hover .v17st-kbd{border-color:#4a4a4a;color:#ffffff}
+
+/* The mockup's #ix-toast sits at the top of .v17-app; the dialog (z-index 50) would cover it. */
+.v17 .ix-toast.den-shortcuts-toast{z-index:51}

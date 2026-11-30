@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "github": {
+      "type": "http",
+      "url": "https://api.github.com/mcp"
+    },
+    "notes": {
+      "command": "node",
+      "args": ["notes-mcp.js"]
+    }
+  },
+  "projects": {
+    "C:\\Users\\alex\\api-server": {
+      "mcpServers": {
+        "local-db": {
+          "command": "node",
+          "args": ["local-db.js"]
+        }
+      }
+    }
+  }
+}

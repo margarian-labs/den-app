@@ -1,0 +1,7 @@
+/* Copied unchanged from v1-interactive.html: two NEEDS YOU cards sit 11 px apart. */
+.v17 .v17s-nu-item + .v17s-nu-item{margin-top:11px}
+/* The box keeps the mockup's metrics; a long tool name or command stays on one line and cuts with an ellipsis (the span's title holds the full text). */
+.den-needs-box{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* Answer buttons dim while their call runs, or while nothing is ticked. */
+.den-needs-dis{opacity:.4}
+.den-needs-error{color:#FF6B80;font-size:11px;margin-top:4px}

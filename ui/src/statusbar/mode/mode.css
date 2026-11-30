@@ -1,0 +1,5 @@
+/* Copied from v1-interactive.html (ix-layer/ix-pop): the menu is a pop-up above the page; the dock's own text styles must not leak in. */
+.v17 .den-mode-menu{font-size:12.5px;line-height:1.45;color:#ececec}
+/* the bypass row is hidden while the session cannot reach that mode (the mockup's ix-hide) */
+.v17 .den-mode-hidden{display:none !important}
+.v17 .v17-bypass.den-mode-chip{cursor:pointer}

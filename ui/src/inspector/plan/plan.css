@@ -1,0 +1,10 @@
+/* The two blocks' edge colours and the goal or loop chip; the chip shrinks, the word Plan keeps its width. */
+.v17 .den-plan-chain {
+  --wc: #6A9BCC;
+}
+.v17 .den-plan-plan {
+  --wc: var(--accent);
+}
+.v17 .v17s-ws .v17s-whd .v17s-wn:has(+ .den-plan-gchip) {
+  flex: 0 0 auto;
+}

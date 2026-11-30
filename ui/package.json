@@ -1,0 +1,18 @@
+{
+  "name": "den-ui",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "@xterm/addon-fit": "file:../vendor/npm/xterm-addon-fit-0.11.0.tgz",
+    "@xterm/xterm": "file:../vendor/npm/xterm-xterm-6.0.0.tgz",
+    "preact": "file:../vendor/npm/preact-11.2.0.tgz"
+  },
+  "devDependencies": {
+    "@esbuild/win32-x64": "file:../vendor/npm/esbuild-win32-x64-0.28.2.tgz",
+    "esbuild": "file:../vendor/npm/esbuild-0.28.2.tgz"
+  }
+}

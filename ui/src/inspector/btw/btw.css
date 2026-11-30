@@ -1,0 +1,13 @@
+/* The BTW pane: the block edge colour (the mockup keeps it in an inline style) and the click-through-only rules it needs. */
+.v17 .den-btw-block { --wc: #AF87FF; }
+
+/* BTW ask box (click-through only, copied unchanged). */
+.v17 .v17i-ask-in { background: transparent; border: 0; outline: 0; margin: 0; padding: 0; font: inherit; font-size: 12px; color: #ececec; }
+.v17 .v17i-ask-in::placeholder { color: #7d7d7d; opacity: 1; }
+.v17 .v17i-ask:focus-within { border-color: rgba(175,135,255,.75); }
+
+/* Click-through only: a folded Side questions block hides its Clear all button too. */
+.v17 .v17i-nopad.v17s-folded > .v17i-one { display: none; }
+
+.v17 .den-btw-note { margin: 0 6px 6px 12px; font-size: 11.5px; line-height: 16px; color: #999999; }
+.v17 .den-btw-error { margin: 0 6px 6px 12px; font-size: 11.5px; line-height: 16px; color: #FF6B80; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }

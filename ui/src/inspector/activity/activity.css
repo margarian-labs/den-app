@@ -1,0 +1,4 @@
+/* The edge colours the mockup draws with an inline style="--wc:..." on each block. */
+.v17 .den-activity-ws{--wc:#6A9BCC}
+.v17 .den-activity-art{--wc:var(--accent)}
+.v17 .den-activity-files{--wc:#B1B9F9}

@@ -1,0 +1,5 @@
+/* The rail is drawn when the inspector is folded; the mockup shows it through .v17rz-rf on .v17-app, which this app sets by rendering it. */
+.v17 .v17rz-rail.den-inspector-rail{display:flex}
+/* The flyout reuses the mockup's folded-flyout rule (.v17rz-rf.v17rz-rfly .v17-insp) with a class this app sets on the aside itself. */
+.v17 .v17-insp.den-inspector-flyout{display:flex;position:absolute;z-index:8;top:0;bottom:0;right:52px;width:var(--v17-rw,350px);border-left:1px solid #3a3a3a;box-shadow:-18px 0 40px rgba(0,0,0,.55)}
+.v17 .v17-insp.den-inspector-flyout > .v17rz-edge{display:none}

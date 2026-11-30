@@ -1,0 +1,6 @@
+/* The rail is drawn when the sidebar is folded; the mockup shows it through .v17rz-lf on .v17-app, which this app sets by rendering it. */
+.v17 .v17rz-rail.den-sidebar-rail{display:flex}
+/* The session menu rides above the centre. */
+.v17 .den-sidebar-menu{z-index:20}
+/* Resume is disabled while the session runs: the mockup's disabled look (opacity .4, no pointer). */
+.v17 .v17m-it.den-sidebar-off{opacity:.4;cursor:default;pointer-events:none}

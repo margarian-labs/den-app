@@ -1,0 +1,8 @@
+/* Rules the mockup draws that the app lacks, copied from v1-interactive.html: hiding an element
+   (.ix-hide, used for the text area while the user's editor holds the prompt) and keeping the
+   sheet above the veil in that state (the mockup marks the centre, the app marks the sheet). */
+.v17 .ix-hide{display:none !important}
+.v17 .v17ft-sheet.den-box-sheet-ed{position:relative;z-index:5;flex:0 0 auto}
+
+/* A failed call: its text as a red note line in the sheet, in the app's error red. */
+.v17 .den-box-error{color:#FF6B80;font-size:11.5px;margin-top:7px}

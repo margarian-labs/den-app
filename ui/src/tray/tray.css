@@ -1,0 +1,15 @@
+/* The click-through marks the tray's x and + Add .ix-click (v1-interactive.html line 1433) and mockup.css does not carry that rule. */
+.v17 .v17ft-chip-x{cursor:pointer}
+.v17 .v17ft-add{cursor:pointer}
+/* The + Add picker is a pop-up above the page (the mockup's .ix-pop, v1-interactive.html line 1440). */
+.v17 .den-tray-pick{position:absolute;z-index:41;font-size:12.5px;line-height:1.45;color:#ececec}
+/* The file rows: the name keeps its width, the folder gives way (the mockup's pick rows hold short text). */
+.v17 .den-tray-pick .v17-pick-name{flex:0 0 auto}
+.v17 .den-tray-pick .v17-pick-path{flex:1 1 auto}
+/* The file list under the search box scrolls when it is long. */
+.v17 .den-tray-pick-list{max-height:280px;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#3a3a3a transparent}
+.v17 .den-tray-pick-list::-webkit-scrollbar{width:6px}
+.v17 .den-tray-pick-list::-webkit-scrollbar-track{background:transparent}
+.v17 .den-tray-pick-list::-webkit-scrollbar-thumb{background:#3a3a3a;border-radius:3px}
+/* No file matches the search: a quiet note in the list. */
+.v17 .den-tray-pick-none{padding:14px 10px;font-size:12.5px;color:#999999;text-align:center}

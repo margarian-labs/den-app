@@ -1,0 +1,34 @@
+/* First start pieces. */
+/* The mockup's alternate screens (`.ix-lgs`) carry their own placement rule in the mockup page;
+   the app's stylesheet copy (from v1-layout.html, which has no such screen) does not, so the
+   welcome brings those three rules along. */
+.v17 .ix-lgs {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  display: flex;
+  background: #0f0f0f;
+  overflow: auto;
+}
+.v17 .ix-lgs .v17lg-body {
+  min-height: min-content;
+}
+.v17 .ix-lgs .v17lg-btn,
+.v17 .ix-lgs .v17lg-btn-p {
+  cursor: pointer;
+}
+/* The mockup frames the centre with an inline `position: relative` where a layer or the hooks
+   bar sits inside it. */
+.v17 .v17-center {
+  position: relative;
+}
+/* The path field: the mockup draws no form for it (the interaction only toasts), so the width
+   comes from here. */
+.v17 .den-firststart-path {
+  width: 380px;
+}
+.den-firststart-detail {
+  display: block;
+  margin-top: 4px;
+  color: #bdbdbd;
+}

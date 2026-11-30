@@ -1,0 +1,4 @@
+{"type":"user","uuid":"fixture-user-1","message":{"role":"user","content":[{"type":"text","text":"[Image: source: C:\\Users\\alex\\Pictures\\orders.png]"},{"type":"image","source":{"type":"base64","media_type":"image/png","data":"iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGP4z8AAAAMBAQDJ/pLvAAAAAElFTkSuQmCC"}}]}}
+not json at all
+{"type":"assistant","uuid":"fixture-assistant-1","message":{"role":"assistant","content":[{"type":"text","text":"I can see the orders export."}]}}
+{"type":"user","uuid":"fixture-user-2","message":{"role":"user","content":[{"type":"text","text":"[Image #2], [Image #3]"},{"type":"image","source":{"type":"base64","media_type":"image/png","data":"iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGNg+M8AAAICAQB7CYF4AAAAAElFTkSuQmCC"}},{"type":"image","source":{"type":"base64","media_type":"image/png","data":"iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGNgYPgPAAEDAQAIicLsAAAAAElFTkSuQmCC"}}]}}

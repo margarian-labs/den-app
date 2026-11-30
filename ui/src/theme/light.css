@@ -1,0 +1,72 @@
+/* area block w4 light, paper and frost (click-through only, 2026-11-20): named overrides. Every selector starts with html[data-den-lt] (set by applyTheme for the light themes only; html[data-den-lt="frost"] is Frost alone),
+   which the theme engine skips (KEEP), so the values here are final. The dark themes never see them. */
+/* the accent text and fills use the deepened ink (--accent-ink, set by the Den colour code); --accent on the root keeps the plan's shade */
+html[data-den-lt] body{--accent:var(--accent-ink)}
+/* accent tints are lighter than in the dark themes, so the accent text reads 4.5:1 on them */
+html[data-den-lt] .v17 .v17s-nu{background:linear-gradient(100deg,rgba(var(--accent-rgb),.09),rgba(var(--accent-rgb),.045) 65%,rgba(var(--accent-rgb),.02))}
+html[data-den-lt] .v17 .v17s-nu-box{background:rgba(255,255,255,.62)}
+html[data-den-lt] .v17 .v17s-nu-q code{background:rgba(255,255,255,.6)}
+html[data-den-lt] .v17 .v17d-btn.v17d-primary{background:rgba(255,255,255,.72)}
+html[data-den-lt] .v17 .v17cs-rec{background:rgba(var(--accent-rgb),.12)}
+html[data-den-lt] .v17 .v17s-act-need{background:rgba(255,255,255,.65)}
+html[data-den-lt] .v17 .v17ch-i-ch .v17s-sr-need .v17ch-i-n{background:rgba(255,255,255,.7)}
+/* buttons filled with the accent gradient: white text on the darker button ends (--accent-btn-a and -b are set by the Den colour code) */
+html[data-den-lt] .v17 .v17n-start,html[data-den-lt] .v17 .v17lg-btn-p{background:linear-gradient(135deg,var(--accent-btn-a),var(--accent-btn-b));color:#ffffff}
+html[data-den-lt] .v17 .v17n-start:hover,html[data-den-lt] .v17 .v17lg-btn-p:hover,html[data-den-lt] .v17 .v17lg-btn-p:focus-visible{background:linear-gradient(135deg,color-mix(in srgb,var(--accent-btn-a) 85%,#000),color-mix(in srgb,var(--accent-btn-b) 85%,#000))}
+html[data-den-lt] .v17 .v17lg-k{color:#ffffff;background:rgba(0,0,0,.2)}
+html[data-den-lt] .v17 .v17rz-bd-need{background:var(--accent);color:#ffffff}
+html[data-den-lt] .v17 .v17rz-bd-work{background:#2e6d3b;color:#ffffff}
+/* switches: a track that shows against the panel (3:1), a white thumb on both states */
+html[data-den-lt] .v17 .v17st-tg{background:#838383}
+html[data-den-lt] .v17 .v17st-tg i,html[data-den-lt] .v17 .v17st-tg.v17st-on i{background:#ffffff}
+html[data-den-lt] .v17 .v17st-tg.v17st-on{background:var(--accent)}
+/* input outlines: 3:1 against the panel */
+html[data-den-lt] .v17 .v17st-find,html[data-den-lt] .v17 .v17st-numv,html[data-den-lt] .v17 .v17n-box{border-color:#838383}
+/* the terminal shows Claude Code's own light theme while "Claude Code's theme follows the app theme" is on (the default). Roles and values come from the installed CLI (2.1.329, light table):
+   text 0,0,0 / inactive 102,102,102 / claude 215,119,87 / success 44,122,57 / diffAddedWord 47,157,68 / diffRemovedWord 209,69,75 / permission 87,105,247 / promptBorder 138,138,138 / userMessageBackground 240,240,240.
+   The background is the theme's lightest panel surface (white). */
+html[data-den-lt] .v17 .v17-term{background:#ffffff;color:rgb(0,0,0)}
+html[data-den-lt] .v17 .v17-term .v17-d,html[data-den-lt] .v17 .v17-perm-sub,html[data-den-lt] .v17 .v17-perm-opt{color:rgb(102,102,102)}
+html[data-den-lt] .v17 .v17-term .v17-o,html[data-den-lt] .v17 .v17-perm-sel{color:rgb(215,119,87)}
+html[data-den-lt] .v17 .v17-term .v17-g{color:rgb(44,122,57)}
+html[data-den-lt] .v17 .v17-term .v17-add{color:rgb(47,157,68)}
+html[data-den-lt] .v17 .v17-term .v17-del{color:rgb(209,69,75)}
+html[data-den-lt] .v17 .v17-you{color:rgb(0,0,0);background:rgb(240,240,240)}
+html[data-den-lt] .v17 .v17-perm{border-color:rgb(87,105,247);background:rgba(87,105,247,.05)}
+html[data-den-lt] .v17 .v17-perm-h{color:rgb(87,105,247)}
+html[data-den-lt] .v17 .v17-perm-cmd,html[data-den-lt] .v17 .v17-perm-q{color:rgb(0,0,0)}
+html[data-den-lt] .v17 .v17-box{border-color:rgb(138,138,138);color:rgb(102,102,102)}
+html[data-den-lt] .v17 .v17-term .v17-box:focus-within{border-color:rgb(0,0,0)}
+html[data-den-lt] .v17 .v17-box .ix-box-in{color:rgb(0,0,0);caret-color:rgb(0,0,0)}
+/* the same switch off: Claude Code keeps its own (dark) theme, so the terminal stays as in the dark themes */
+html[data-den-lt][data-den-cc="off"] .v17 .v17-term{background:#0f0f0f;color:#ececec}
+html[data-den-lt][data-den-cc="off"] .v17 .v17-term .v17-d,html[data-den-lt][data-den-cc="off"] .v17 .v17-perm-sub,html[data-den-lt][data-den-cc="off"] .v17 .v17-perm-opt{color:#999999}
+html[data-den-lt][data-den-cc="off"] .v17 .v17-term .v17-o,html[data-den-lt][data-den-cc="off"] .v17 .v17-perm-sel{color:#D77757}
+html[data-den-lt][data-den-cc="off"] .v17 .v17-term .v17-g{color:#4EBA65}
+html[data-den-lt][data-den-cc="off"] .v17 .v17-term .v17-add{color:#38A660}
+html[data-den-lt][data-den-cc="off"] .v17 .v17-term .v17-del{color:#B3596B}
+html[data-den-lt][data-den-cc="off"] .v17 .v17-you{color:#ececec;background:#373737}
+html[data-den-lt][data-den-cc="off"] .v17 .v17-perm{border-color:#B1B9F9;background:rgba(177,185,249,.05)}
+html[data-den-lt][data-den-cc="off"] .v17 .v17-perm-h{color:#B1B9F9}
+html[data-den-lt][data-den-cc="off"] .v17 .v17-perm-cmd{color:#ffffff}
+html[data-den-lt][data-den-cc="off"] .v17 .v17-perm-q{color:#ececec}
+html[data-den-lt][data-den-cc="off"] .v17 .v17-box{border-color:#888888;color:#999999}
+html[data-den-lt][data-den-cc="off"] .v17 .v17-term .v17-box:focus-within{border-color:#ececec}
+html[data-den-lt][data-den-cc="off"] .v17 .v17-box .ix-box-in{color:#ececec;caret-color:#ececec}
+/* Frost only (html[data-den-lt="frost"]): its selection colour (#BDC7D3) is darker than Light's and Paper's, so grey and coloured text on selected or hovered rows is darkened to keep 4.5:1 */
+html[data-den-lt="frost"] .v17 :is(.v17m-it:hover,.v17m-on) :is(.v17m-sub,.v17m-k),
+html[data-den-lt="frost"] .v17 .v17-upmi.v17-upmi-on .v17-upmi-note,
+html[data-den-lt="frost"] .v17 .v17-upmi.v17-upmi-on:hover .v17-upmi-note,
+html[data-den-lt="frost"] .v17 .v17n-mrow-on :is(.v17n-mnote,.v17cs-fm),
+html[data-den-lt="frost"] .v17 .v17-pick-row-on :is(.v17-pick-path,.v17-pick-when){color:#3F464E}
+html[data-den-lt="frost"] .v17 .v17-upmi.v17-upmi-on .v17-upmi-chk{color:color-mix(in srgb,var(--accent-tint) 78%,#000)}
+html[data-den-lt="frost"] .v17 .v17m-on .v17ny-warn{color:#594202}
+html[data-den-lt="frost"] .v17 .v17-pick-row-on .v17d-tag.v17d-nwd{color:#34443A}
+html[data-den-lt="frost"] .v17 .v17-pick-row-on .v17d-tag.v17d-hlx{color:#24415F}
+html[data-den-lt="frost"] .v17 .v17-pick-row-on .v17d-tag.v17d-ldg{color:#1E4A43}
+html[data-den-lt] .v17 .v17-wf-item-on .v17-wf-folder,html[data-den-lt] .v17 .v17-wf-navrow-on .v17-wf-folder,html[data-den-lt] .v17 .v17-wf-item-on .v17-wf-folder:before,html[data-den-lt] .v17 .v17-wf-navrow-on .v17-wf-folder:before{border-color:#4D7094}
+html[data-den-lt] .v17 .v17n-mrow-on .v17n-ck{color:#4D7094}
+/* contrast fixes (2026-11-20): the start box hint under the open @ list, the past or done session name in the sidebar session rows, and the unselected theme tile outline (3:1) in all three light themes */
+html[data-den-lt] .v17 .v17n-hint{color:#565656}
+html[data-den-lt] .v17 .v17s-sr-past .v17s-nm,html[data-den-lt] .v17 .v17s-sr-done .v17s-nm{color:#535353}
+html[data-den-lt] .v17 .v17st-theme-tile:not(.v17st-tton){border-color:#878787}

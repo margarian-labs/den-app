@@ -1,0 +1,14 @@
+/* The view menu is fixed, so the dock's overflow:hidden cannot clip it; the 300px width and wrapping come from
+   the mockup's inline style on the #ix-ftview pop-up's inner `.v17-upmenu`. In the mockup #ix-ftview is a child
+   of .v17-app and inherits the .v17 base type; the dock is 11.5px/#999999/nowrap, so re-anchor those here. */
+.v17 .den-view-menu{position:fixed;z-index:50;font-size:12.5px;line-height:1.45;color:#ececec}
+.v17 .den-view-menu .v17-upmenu{width:300px;white-space:normal}
+.v17 .den-view-menu .v17-upmi{cursor:pointer}
+.v17 .den-view-menu .v17-upmi:hover{background:#2a2a2a}
+.v17 .den-view-menu .v17-upmi.v17-upmi-on:hover{background:#264F78}
+.v17 .v17ft-view.den-view-chip{cursor:pointer}
+/* Den's small box for the transcript search, drawn where ft-find puts the search line: over the terminal's top,
+   on the terminal's own background so it reads as a strip and not as text over the transcript. One terminal row:
+   12.5px at line-height 1.62 (the mockup's rule) gives 20.25px before the .v17 zoom. */
+.v17 .den-view-find{position:fixed;z-index:41;display:flex;align-items:center;gap:9px;box-sizing:border-box;padding:0 20px;background:#0f0f0f;font-family:"Cascadia Code",Consolas,monospace;font-size:12.5px;line-height:1.62;white-space:nowrap}
+.v17 .den-view-find input.den-view-find-in{width:34ch;height:20px;box-sizing:border-box;margin:0;padding:0 2px;border:0;outline:0;background:transparent;color:#ececec;caret-color:#ececec;font:inherit;letter-spacing:inherit}

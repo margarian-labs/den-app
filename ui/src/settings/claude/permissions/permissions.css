@@ -1,0 +1,5 @@
+/* The scope tag sits where the mockup's remove x sits: at the end of the rule line.
+   A rule line is monospace; the mockup's quiet chip keeps the app font. */
+.v17 .den-permissions-scope{margin-left:auto;font-family:"Segoe UI Variable","Segoe UI",system-ui,sans-serif}
+/* A failed read: the mockup's note, in the error colour. */
+.v17 .den-permissions-error{color:#FF6B80}

@@ -1,0 +1,5 @@
+/* The mockup's read-only switch look: it shows the plugin's state and takes no click. */
+.v17 .den-extensions-ro{cursor:default;opacity:.55}
+.v17 .den-extensions-ro:hover{box-shadow:none}
+/* A failed read: the mockup's note, in the error colour. */
+.v17 .den-extensions-error{color:#FF6B80}

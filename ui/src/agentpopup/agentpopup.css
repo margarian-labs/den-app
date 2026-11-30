@@ -1,0 +1,4 @@
+/* Copied from v1-interactive.html: the pop-up layer's own class (not in mockup.css). */
+.v17 .den-agentpopup-pop{position:absolute;z-index:45}
+/* The job output: plain text in the .v17ap-term style, wrapped to the box. */
+.v17 .den-agentpopup-out{margin:0;font:inherit;white-space:pre-wrap;word-break:break-word}

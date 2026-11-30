@@ -1,0 +1,6 @@
+/* The click-through page gives its clickable items a pointer cursor at load; the inspector's tabs click, so they get one.
+   Click-through only (v1-interactive.html, near the "gray hover rows" block): the active tab's grey is darker than the base,
+   and the count on the active Agents tab is lighter green. The den-insp class lifts both over mockup.css, which loads later. */
+.v17 .den-insp .v17b-seg-item{cursor:pointer}
+.v17 .den-insp .v17i-seg .v17b-seg-on{background:#2a2a2a}
+.v17 .den-insp .v17i-seg .v17b-seg-on .v17ag-count{color:#63CC7A}

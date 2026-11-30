@@ -1,0 +1,5 @@
+/* The mockup's toast, in the black theme only (v1-interactive.html: html[data-den-theme="black"] .v17 .ix-toast): the text-size badge. */
+html[data-den-theme="black"] .v17 .ix-toast {
+  background: #181818;
+  border-color: #353535;
+}

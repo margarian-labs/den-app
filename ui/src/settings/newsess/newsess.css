@@ -1,0 +1,4 @@
+/* The mockup draws the Model and Permission mode selects with an inline min-width:150px. */
+.v17 .v17st-pane[data-g="newsess"] .v17st-sel {
+  min-width: 150px;
+}

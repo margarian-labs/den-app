@@ -1,0 +1,197 @@
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: #1e1e1e;
+  color: #d4d4d4;
+  font: 13px system-ui, sans-serif;
+}
+
+#app {
+  display: flex;
+  height: 100%;
+  overflow: hidden;
+}
+
+.left {
+  box-sizing: border-box;
+  flex: none;
+  width: 280px;
+  padding: 8px;
+  overflow-y: auto;
+  background: #252526;
+}
+
+.launch {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.launch label {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.launch input,
+.launch textarea {
+  width: 100%;
+}
+
+.dimensions {
+  display: flex;
+  gap: 6px;
+}
+
+.dimensions label {
+  flex: 1 1 0;
+}
+
+input:not([type="checkbox"]),
+textarea,
+select {
+  box-sizing: border-box;
+  padding: 2px 4px;
+  border: none;
+  background: #1e1e1e;
+  color: #d4d4d4;
+  font: inherit;
+}
+
+input[type="checkbox"] {
+  accent-color: #d97757;
+}
+
+textarea {
+  resize: vertical;
+}
+
+button {
+  padding: 3px 8px;
+  border: none;
+  background: #d97757;
+  color: #1e1e1e;
+  font: inherit;
+  cursor: pointer;
+}
+
+.error {
+  min-height: 15px;
+  margin: 6px 0;
+  color: #d97757;
+  overflow-wrap: anywhere;
+}
+
+.terminals {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.term-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  padding: 4px;
+  background: #1e1e1e;
+  cursor: pointer;
+}
+
+.term-row.selected {
+  outline: 1px solid #d97757;
+}
+
+.term-row .info {
+  flex: 1 1 100%;
+  overflow-wrap: anywhere;
+}
+
+.term-row button {
+  padding: 1px 6px;
+}
+
+.main {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.terminal {
+  position: relative;
+  flex: 3 1 0;
+  min-height: 60%;
+  overflow: hidden;
+  background: #1e1e1e;
+}
+
+.terminal-host {
+  width: 100%;
+  height: 100%;
+}
+
+.log-section {
+  display: flex;
+  flex: 2 1 0;
+  flex-direction: column;
+  min-height: 0;
+  background: #252526;
+}
+
+.log-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px;
+}
+
+.log-toolbar label {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.log-toolbar input[type="text"] {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.log {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: auto;
+}
+
+.log-table {
+  border-collapse: collapse;
+  white-space: pre;
+}
+
+.log-table td {
+  padding: 1px 6px 1px 0;
+}
+
+.log-table td.time,
+.log-table td.length {
+  text-align: right;
+}
+
+.log-table tr.dir-in td.dir {
+  color: #d97757;
+}
+
+.send-box {
+  display: flex;
+  gap: 6px;
+  padding: 4px;
+}
+
+.send-box input {
+  flex: 1 1 auto;
+  min-width: 0;
+}

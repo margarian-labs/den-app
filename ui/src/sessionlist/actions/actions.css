@@ -1,0 +1,11 @@
+/* The action rows (the Actions group while typing) live in mockup.css; only the missing bits are here. */
+/* Copied from v1-interactive.html (area block w6): the forms use real inputs. */
+.v17 input.v17sl-in{outline:0}
+.v17 .v17sl-in:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(var(--accent-rgb),.12)}
+.v17 input.v17sl-in{width:100%;margin:0;caret-color:#ececec}
+.v17 input.v17sl-in:not(.v17sl-mono){font-family:inherit}
+/* The panel hides "No sessions match" once any action row shows (mockup.css has no ix-hide here). */
+.den-sessionlist-pop .v17tl-body:has(> .v17tl-sec.v17tl-acts) .v17tl-empty{display:none}
+/* Copied from v1-interactive.html (area block w6): the Runs in chip only shows the folder, it does not react to the mouse. */
+.v17 .v17sl-form .v17n-chip:hover{background:#161616}
+.den-actions-error{color:#FF6B80;font-size:11px;margin-top:6px}

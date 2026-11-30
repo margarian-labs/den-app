@@ -1,0 +1,4 @@
+/* The mockup has no red note or red text; a parse error or a failed open shows as one. */
+.v17 .v17st-note.den-files-err{background:rgba(255,107,128,.10);color:#FF6B80}
+.v17 .den-files-err{color:#FF6B80}
+.v17 .den-files-miss{color:#999999;font-style:italic}
