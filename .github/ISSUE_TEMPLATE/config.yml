@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Request a change or feature
+    url: https://github.com/margarian-labs/den-app/discussions/categories/ideas
+    about: Ask for a change or a new feature; vote with a thumbs up.
+  - name: Ask a question
+    url: https://github.com/margarian-labs/den-app/discussions/categories/q-a
+    about: Ask how to do something in Den.

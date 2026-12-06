@@ -1,0 +1,27 @@
+name: Report a bug
+description: Something in Den broke or acts wrong
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Den never sends anything by itself: you see and edit all of this before posting. Never paste code, prompts, agent chats, sign-ins or tokens.
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened, and what you expected
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen again
+    validations:
+      required: false
+  - type: textarea
+    id: den-adds
+    attributes:
+      label: What Den added
+      description: "Den fills this in: versions and the last lines of Den's own log, with your user name and folders removed. Edit anything you do not want to share."
+    validations:
+      required: false
